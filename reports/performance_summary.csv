@@ -1,0 +1,4 @@
+student_id,name,department,average_score,highest_score,lowest_score,subjects,performance_band
+S103,Meera Nair,Information Technology,88.33333333333333,94,84,3,Excellent
+S101,Ananya Sharma,Information Technology,84.5,89,80,2,Good
+S102,Rahul Verma,Computer Science,72.0,75,69,2,Good

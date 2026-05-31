@@ -1,0 +1,58 @@
+[
+  {
+    "student_id": "S101",
+    "subject": "Python Programming",
+    "internal_marks": 28,
+    "external_marks": 61,
+    "total": 89,
+    "grade": "A"
+  },
+  {
+    "student_id": "S101",
+    "subject": "Statistics for Analytics",
+    "internal_marks": 25,
+    "external_marks": 55,
+    "total": 80,
+    "grade": "A"
+  },
+  {
+    "student_id": "S102",
+    "subject": "Python Programming",
+    "internal_marks": 21,
+    "external_marks": 48,
+    "total": 69,
+    "grade": "C"
+  },
+  {
+    "student_id": "S102",
+    "subject": "Database Systems",
+    "internal_marks": 24,
+    "external_marks": 51,
+    "total": 75,
+    "grade": "B"
+  },
+  {
+    "student_id": "S103",
+    "subject": "Python Programming",
+    "internal_marks": 29,
+    "external_marks": 65,
+    "total": 94,
+    "grade": "A+"
+  },
+  {
+    "student_id": "S103",
+    "subject": "Database Systems",
+    "internal_marks": 26,
+    "external_marks": 58,
+    "total": 84,
+    "grade": "A"
+  },
+  {
+    "student_id": "S103",
+    "subject": "Statistics for Analytics",
+    "internal_marks": 27,
+    "external_marks": 60,
+    "total": 87,
+    "grade": "A"
+  }
+]

@@ -1,0 +1,4 @@
+course_id,course_name,credits,fee_per_credit
+PY201,Python Programming,4,1500
+DB202,Database Systems,3,1400
+ST203,Statistics for Analytics,3,1300
