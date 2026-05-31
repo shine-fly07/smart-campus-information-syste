@@ -22,4 +22,6 @@ This mini project integrates the Lab 1 to Lab 8 concepts into one Python console
 - `reports/performance_summary.csv`
 - `reports/performance_chart.png`
 
+## Install requirements.txt file
 
+pip install -r requirements.txt
